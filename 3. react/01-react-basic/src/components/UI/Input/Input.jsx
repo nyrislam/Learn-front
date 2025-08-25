@@ -1,0 +1,6 @@
+import React, { forwardRef } from "react";
+import "./Input.css";
+
+export const Input = forwardRef((props, ref) => {
+  return <input ref={ref} className="Input" {...props} />;
+});

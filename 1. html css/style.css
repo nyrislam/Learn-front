@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    background-color: #f1f1f1;
+    color: #0f141e;
+    font-size: 16px;
+    font-weight: normal;
+    font-family: "Montserrat", sans-serif;
+    /* font: 16px normal "Montserrat", sans-serif; */
+}
+
+a{
+    color: #0f141e;
+    text-decoration: none;
+}
+a:hover{
+    color: red;
+    text-decoration:underline;
+}
+a:active{
+    text-decoration:overline;
+}
+a:visited{
+    color: green;
+}
+.card {
+    padding: 15px 20px;
+    background-color: white;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+.person {
+    width: 200px;
+    border-radius: 50%;
+    box-shadow: 4px 4px 14px rgb(0, 0, 0, 0.10);
+}
+.info{
+    margin-bottom: 25px;
+    display: flex;
+}
+.info-txt{
+        margin-left: 20px;
+}
+.info p {
+    color: #282828;
+    margin: 0;
+    font-style: italic;
+    font-weight: bold;
+    text-decoration: none;
+    /* text-transform: uppercase; */
+    /* letter-spacing: 5px; */
+    /* word-spacing: 42px; */
+}
+.list {
+    padding: 0 20px;
+    list-style: none;
+}
+.list li {
+    color: #282828;
+    margin-bottom: 10px;
+}
+.all {
+    max-width: 75%;
+    margin: auto;
+}
+/* .yt {
+    background-color: aliceblue;
+    padding: 15px;
+    border: 1px solid black;
+    margin: 10px;
+    border-bottom-width: 10px;
+    border-top-style: dashed;
+    border-right-color: red;
+
+} */
+.box img{
+    float: left;
+    /* background: #0f141e; */
+    height: 300px;
+    width: 300px;
+    border: 1px solid #0f141e;
+    box-sizing: border-box;
+}
+.table {
+    margin-bottom: 20px;
+}
+.table td th{
+    padding-bottom: 10px;
+}
+.table td:nth-child(2){
+color: #231dd2;
+}
+.table tr:nth-child(odd){
+    background-color: #f1f1f1;
+}
+.Contact {
+    text-align: center;
+}
+.form-group label{
+    display: block;
+}
+.form-group input,
+.form-group textarea{
+    width: 100%;
+    box-sizing: border-box;
+    border: none;
+    background: transparent;
+    border-bottom: 1px solid black;
+    outline: none;
+    padding: 10px 0 10px;
+    font-family: monospace;
+    margin-bottom: 10px;
+}
+.row{
+    display: flex;
+    margin-bottom: 20px;
+}
+.row > .form-group {
+    width: 50%;
+}
+.row > .form-group:first-child {
+    margin-right: 20px;
+}
+.submit{
+    background-color: #0f141e;
+    padding: 10px;
+    color: #f1f1f1;
+    border: none;
+    cursor: pointer;
+}
+.submit:hover{
+    opacity: 0.8;
+}

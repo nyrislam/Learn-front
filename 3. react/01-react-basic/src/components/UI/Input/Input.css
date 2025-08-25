@@ -1,0 +1,14 @@
+.Input{
+    justify-content: center;
+    height: 50px;
+    width: 100%;
+    margin: 8px;
+    padding: 16px;
+    background: rgba(229, 229, 229, 0.2);
+    border: 1px solid rgba(229, 229, 229, 0.4);
+    border-radius: 8px;
+}
+.Input:hover{
+    background: rgba(229, 229, 229, 0.4);
+    border: 1px solid rgba(229, 229, 229, 0.8);
+}
